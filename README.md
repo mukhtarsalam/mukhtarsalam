@@ -1,37 +1,47 @@
+# Mukhtar Abdussalam
 
+**Software Engineer · C#/.NET · React/TypeScript · SQL**
 
-<!--
-## Hi there 👋
-**mukhtarsalam/mukhtarsalam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications, APIs and data-backed workflows, with a focus on accessible interfaces, clear application logic and maintainable code.
 
-Here are some ideas to get you started:
+I am **Co-founder & CTO of NORA CLOUD SERVICES NIGERIA LTD**. My work includes Nora's MedandMi product and software delivered for clients. I also worked in a separate employed developer role at **Derby City Council from February 2025 to August 2026**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering focus
 
-# Hi there, I'm Mukhtar! 👋
+| Area | Technologies and practices |
+| --- | --- |
+| Backend | C#/.NET, Python/Flask, PHP, REST APIs |
+| Frontend | React, TypeScript, JavaScript, HTML and CSS |
+| Data | SQL Server, MySQL, MongoDB |
+| Delivery | Git, automated testing, accessibility, debugging and production support |
 
-I am a **Full-Stack Software Engineer** focused on building robust, scalable, and user-centric web applications. My expertise spans backend architecture using the Microsoft ecosystem and modern, responsive frontends.
+## Selected work
 
-- 🛠️ Currently working with: **.NET Core, React, and TypeScript**
-- 🚀 Passionate about: Clean code, software architecture, and performance optimization
-- 🤝 Open to: Collaboration on open-source projects and interesting tech discussions
+### MedandMi — a Nora product
 
-### 💻 Tech Stack
+A healthcare product with web and mobile applications. My work spans application development, API integration and keeping workflows consistent across web and mobile.
 
-| Backend | Frontend | Database / Tools |
-| :--- | :--- | :--- |
-| C#, .NET Core, Node.js | React, TypeScript, JavaScript | SQL Server, Git |
+### KPMS — delivered through Nora for Khairat Pharmacy
 
+Client-delivered operational software covering production planning, batch records, material movements and finished-goods workflows. Built with Python/Flask and MySQL.
 
-## Github Statistics and Contributions.
+### MadarOne — functional demo
 
-<!-- GitHub Streak Stats (Updated Domain) -->
-[![GitHub Streak](https://streak-stats.demolab.com?user=EdwardIyanda1&theme=dark)](https://git.io/streak-stats)
+A separate demonstration of business operations interfaces and workflows. It presents an English/Arabic interface with attention to responsive layout and usability.
+
+### Derby City Council — employed developer role
+
+Public-service software work in a separate employment role, including application development, integrations and production support.
+
+## What I bring to a team
+
+- Connect frontend interfaces, APIs and data models into usable workflows.
+- Consider accessibility, validation and error handling as part of implementation.
+- Use tests, code review and observed application behaviour to check changes.
+- Explain technical decisions and work through problems with colleagues.
+
+## Connect
+
+[Portfolio](https://mukhtarabdussalam.com) · [LinkedIn](https://www.linkedin.com/in/mukhtar-abdussalam-5662138a/) · [Email](mailto:mukhtarpeace@gmail.com)
+
+Manchester, UK. Open to software engineering opportunities in Germany, with relocation subject to the required work authorisation.
