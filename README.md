@@ -1,47 +1,52 @@
 # Mukhtar Abdussalam
 
-**Software Engineer · C#/.NET · React/TypeScript · SQL**
+**Software Engineer | C#/.NET, React, TypeScript and SQL**
 
-I build web applications, APIs and data-backed workflows, with a focus on accessible interfaces, clear application logic and maintainable code.
+I build applications for public services, healthcare and business operations. My work includes C#/.NET APIs and desktop automation, React interfaces, mobile applications and database-backed workflows.
 
-I am **Co-founder & CTO of NORA CLOUD SERVICES NIGERIA LTD**. My work includes Nora's MedandMi product and software delivered for clients. I also worked in a separate employed developer role at **Derby City Council from February 2025 to August 2026**.
+I am Co-founder and CTO at Nora Cloud Services Nigeria Ltd. I worked at Nora as a software developer before joining Derby City Council, then returned to Nora as CTO after my Derby contract ended.
 
-## Engineering focus
+## Experience
 
-| Area | Technologies and practices |
+| Period | Role |
 | --- | --- |
-| Backend | C#/.NET, Python/Flask, PHP, REST APIs |
-| Frontend | React, TypeScript, JavaScript, HTML and CSS |
-| Data | SQL Server, MySQL, MongoDB |
-| Delivery | Git, automated testing, accessibility, debugging and production support |
+| 2026 to present | Co-founder & CTO, Nora Cloud Services. Returned after Derby. |
+| February 2025 to August 2026 | Web Application Developer, Derby City Council |
+| November 2019 to February 2025 | Software Developer, Nora Cloud Services |
 
 ## Selected work
 
-### MedandMi: a Nora product
+### [Derby City Council](https://mukhtarabdussalam.com/work/derby-city-council.html)
 
-A healthcare product with web and mobile applications. My work spans application development, API integration and keeping workflows consistent across web and mobile.
+Public-service applications using C#, ASP.NET Core, SQL Server and React/JavaScript. I also built a C# WPF tenancy-verification tool with Playwright, identity checks and manual review for exceptions. The council used a private Azure DevOps environment for development collaboration.
 
-### KPMS: delivered through Nora for Khairat Pharmacy
+### [MedandMi](https://mukhtarabdussalam.com/work/medandmi.html)
 
-Client-delivered operational software covering production planning, batch records, material movements and finished-goods workflows. Built with Python/Flask and MySQL.
+I am Co-founder and CTO of this healthcare product under Nora. Work spans React web and React Native mobile applications, Python APIs and MongoDB. Payment and booking work includes checking payment references, amounts and currency, transaction handling and regression tests for conflicting booking requests.
 
-### MadarOne: functional demo
+### [KPMS for Khairat Pharmacy](https://mukhtarabdussalam.com/work/kpms.html)
 
-A separate demonstration of business operations interfaces and workflows. It presents an English/Arabic interface with attention to responsive layout and usability.
+Delivered through Nora using Python/Flask and MySQL. The system covers production planning, batch records, material movements, finished-goods stock and staff administration.
 
-### Derby City Council: employed developer role
+### [KickLoom](https://mukhtarabdussalam.com/kickloom-details.html)
 
-Public-service software work in a separate employment role, including application development, integrations and production support.
+An independent sports content and subscription project with a React frontend and a C#/.NET backend implementation. The backend includes payment verification, authentication tests using xUnit and Moq, and a GitHub Actions build and test workflow.
 
-## What I bring to a team
+### [MadarOne](https://mukhtarabdussalam.com/work/madarone.html)
 
-- Connect frontend interfaces, APIs and data models into usable workflows.
-- Consider accessibility, validation and error handling as part of implementation.
-- Use tests, code review and observed application behaviour to check changes.
-- Explain technical decisions and work through problems with colleagues.
+A functional business-operations demo with English and Arabic interfaces. The case study explains the demo's scope and what has been implemented.
 
-## Connect
+## Technical work
 
-[Portfolio](https://mukhtarabdussalam.com) · [LinkedIn](https://www.linkedin.com/in/mukhtar-abdussalam-5662138a/) · [Email](mailto:mukhtarpeace@gmail.com)
+- **Backend:** C#/.NET, Python/Flask, PHP and REST APIs.
+- **Frontend and mobile:** React, JavaScript, TypeScript and React Native/Expo. Separate TypeScript mobile work includes offline state and notification navigation.
+- **Data:** SQL Server, MySQL and MongoDB.
+- **Delivery:** Git, automated tests, accessibility, debugging and production support.
+
+Most recent employer, client and product source code is private. The case studies explain the work without publishing proprietary code. Public learning projects are labelled separately in their repository documentation.
+
+## Contact
+
+[Portfolio](https://mukhtarabdussalam.com) | [LinkedIn](https://www.linkedin.com/in/mukhtar-abdussalam-5662138a/) | [Email](mailto:mukhtarpeace@gmail.com)
 
 Manchester, UK.
