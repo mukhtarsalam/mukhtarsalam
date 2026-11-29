@@ -17,19 +17,19 @@ I am **Co-founder & CTO of NORA CLOUD SERVICES NIGERIA LTD**. My work includes N
 
 ## Selected work
 
-### MedandMi — a Nora product
+### MedandMi: a Nora product
 
 A healthcare product with web and mobile applications. My work spans application development, API integration and keeping workflows consistent across web and mobile.
 
-### KPMS — delivered through Nora for Khairat Pharmacy
+### KPMS: delivered through Nora for Khairat Pharmacy
 
 Client-delivered operational software covering production planning, batch records, material movements and finished-goods workflows. Built with Python/Flask and MySQL.
 
-### MadarOne — functional demo
+### MadarOne: functional demo
 
 A separate demonstration of business operations interfaces and workflows. It presents an English/Arabic interface with attention to responsive layout and usability.
 
-### Derby City Council — employed developer role
+### Derby City Council: employed developer role
 
 Public-service software work in a separate employment role, including application development, integrations and production support.
 
