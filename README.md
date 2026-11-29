@@ -44,4 +44,4 @@ Public-service software work in a separate employment role, including applicatio
 
 [Portfolio](https://mukhtarabdussalam.com) · [LinkedIn](https://www.linkedin.com/in/mukhtar-abdussalam-5662138a/) · [Email](mailto:mukhtarpeace@gmail.com)
 
-Manchester, UK. Open to software engineering opportunities in Germany, with relocation subject to the required work authorisation.
+Manchester, UK.
